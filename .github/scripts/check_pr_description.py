@@ -22,8 +22,6 @@ import sys
 from base64 import b64decode, b64encode
 from urllib.parse import unquote
 
-import utils.transport
-import utils.session
 EDITOR_URL_PATTERN = re.compile(
     r"https://domainconnect\.paulonet\.eu/dc/free/templateedit\?token=([A-Za-z0-9+/=%]+)"
 )
